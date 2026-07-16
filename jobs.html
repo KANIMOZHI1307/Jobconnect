@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs | JobConnect</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            Job<span>Connect</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="companies.html">Companies</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+
+    </nav>
+</header>
+    <section class="jobs-hero">
+
+    <h1>Find Your Dream Job</h1>
+
+    <p>Browse thousands of job opportunities from top companies.</p>
+
+</section>
+<!-- Search Section -->
+
+<section class="search-section">
+
+    <h2>Search Jobs</h2>
+
+    <div class="search-filter">
+
+        <input type="text" placeholder="Job Title">
+
+        <input type="text" placeholder="Location">
+
+        <select>
+
+            <option>Select Category</option>
+
+            <option>Frontend Developer</option>
+
+            <option>Backend Developer</option>
+
+            <option>UI/UX Designer</option>
+
+            <option>AI / ML Engineer</option>
+
+            <option>Data Analyst</option>
+
+        </select>
+
+        <button>Search</button>
+
+    </div>
+
+</section>
+<!-- Job Listings -->
+
+<section class="job-listings">
+
+    <h2>Available Jobs</h2>
+
+    <div class="jobs-container">
+
+        <div class="job-box">
+
+            <h3>Frontend Developer</h3>
+
+            <h4>Google</h4>
+
+            <p>📍 Chennai</p>
+
+            <p>💰 ₹8 - ₹12 LPA</p>
+
+            <span class="badge full-time">Full Time</span>
+
+            <div class="job-buttons">
+                <a href="job-details.html" class="details-btn">View Details</a>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+
+        </div>
+
+        <div class="job-box">
+
+            <h3>UI/UX Designer</h3>
+
+            <h4>Amazon</h4>
+
+            <p>📍 Bangalore</p>
+
+            <p>💰 ₹7 - ₹10 LPA</p>
+
+            <p>⏰ Full Time</p>
+
+            <div class="job-buttons">
+               <a href="job-details.html" class="details-btn">View Details</a>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+
+        </div>
+
+        <div class="job-box">
+
+            <h3>AI / ML Engineer</h3>
+
+            <h4>Microsoft</h4>
+
+            <p>📍 Hyderabad</p>
+
+            <p>💰 ₹10 - ₹15 LPA</p>
+
+            <span class="badge hybrid">Hybrid</span>
+
+            <div class="job-buttons">
+                <a href="job-details.html" class="details-btn">View Details</a>
+                <button class="apply-btn">Apply Now</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>JobConnect</h3>
+            <p>Your trusted platform to search and apply for jobs across India.</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="jobs.html">Jobs</a>
+            <a href="companies.html">Companies</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact</h3>
+
+            <p>📧 support@jobconnect.com</p>
+
+            <p>📞 +91 9876543210</p>
+
+            <p>📍 Chennai, India</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 JobConnect. All Rights Reserved.
+
+    </p>
+
+</footer>
+<script>
+if (!localStorage.getItem("userEmail")) {
+    alert("Please Login First!");
+    window.location.href = "login.html";
+}
+</script>
+
+<script src="script.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
